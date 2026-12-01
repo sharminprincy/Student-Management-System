@@ -32,7 +32,7 @@ def add_student():
     # DICTIONARY: Store one student's information
     student = {
         "id": student_id,
-        "name": name,
+        "name": Sname,
         "age": age,
         "department": department,
         "marks": marks
